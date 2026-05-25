@@ -2,29 +2,29 @@ package Utenti;
 
 public class Direttore{
 	
-	public void definisciProgrammazioneMensile() {
+	public boolean definisciProgrammazioneMensile() {
 		
-		
+		return true;
 	};
 	
-	public void definisciOrariProiezioni(){
+	public boolean definisciOrariProiezioni(){
 		
-		
+		return true;
 	};
 	
-	public void definisciCostoBiglietto(){
+	public boolean definisciCostoBiglietto(){
 		
-		
+		return true;
 	};
 	
-	public void generaReportMensile(){
+	public boolean generaReportMensile(){
 		
-		
+		return true;
 	};
 	
-	public void generaReportFilm(){
+	public boolean generaReportFilm(){
 		
-		
+		return true;
 	};
 	 
 }

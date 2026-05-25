@@ -7,14 +7,14 @@ public abstract class Utente{
 		
 	}
 	
-	public abstract void acquistaBiglietto();
+	public abstract boolean acquistaBiglietto();
 	
-	public void CercaFilm() {
-		
+	public boolean CercaFilm() {
+		return true;
 	}
 	
-	public void VisualizzaProgrammazioneMensile() {
-		
+	public boolean VisualizzaProgrammazioneMensile() {
+		return true;
 	}
 	
 }
