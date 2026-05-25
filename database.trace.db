@@ -1,0 +1,13 @@
+2026-05-24 18:48:41.711571+02:00 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Syntax error in SQL statement "drop [*]ADMINS"; expected "TABLE, INDEX, USER, SEQUENCE, CONSTANT, TRIGGER, MATERIALIZED, VIEW, ROLE, ALIAS, SCHEMA, ALL OBJECTS, DOMAIN, TYPE, AGGREGATE, SYNONYM"; SQL statement:
+drop ADMINS [42001-240]
+2026-05-24 19:03:21.210600+02:00 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Syntax error in SQL statement "create table programmazione (\000d\000aid_programmazione int auto_increment primary key,\000d\000aid_film varchar(100),\000d\000aid_sala int,\000d\000adata_inizio date not null,\000d\000adata_fine date not null,\000d\000aconstraint fk_prog_film foreign key (id_film) references FiLM (titolo)\000d\000a[*]constraint fk_prog_sala foreign key(id_sala) references sale (id_sala))"; expected "INDEX, ON UPDATE, ON DELETE, NOT DEFERRABLE, DEFERRABLE, NOCHECK, CHECK, ,, )"; SQL statement:
+create table programmazione (
+id_programmazione int auto_increment primary key,
+id_film varchar(100),
+id_sala int,
+data_inizio date not null,
+data_fine date not null,
+constraint fk_prog_film foreign key (id_film) references FiLM (titolo)
+constraint fk_prog_sala foreign key(id_sala) references sale (id_sala)) [42001-240]
